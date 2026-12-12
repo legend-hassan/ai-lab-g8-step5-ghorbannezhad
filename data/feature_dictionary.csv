@@ -1,0 +1,75 @@
+﻿feature_name,feature_group,description_fa
+zcr_mean,Time-domain,نرخ عبور از صفر سیگنال
+zcr_std,Time-domain,نرخ عبور از صفر سیگنال
+rms_mean,Time-domain,انرژی یا دامنه مؤثر سیگنال
+rms_std,Time-domain,انرژی یا دامنه مؤثر سیگنال
+spectral_centroid_mean,Spectral,مرکز ثقل طیف فرکانسی
+spectral_centroid_std,Spectral,مرکز ثقل طیف فرکانسی
+spectral_bandwidth_mean,Spectral,پهنای باند طیفی پیرامون مرکز طیف
+spectral_bandwidth_std,Spectral,پهنای باند طیفی پیرامون مرکز طیف
+spectral_rolloff_mean,Spectral,فرکانس تجمعی شامل ۸۵ درصد انرژی طیف
+spectral_rolloff_std,Spectral,فرکانس تجمعی شامل ۸۵ درصد انرژی طیف
+spectral_flatness_mean,Spectral,میزان تخت یا نویزی بودن طیف
+spectral_flatness_std,Spectral,میزان تخت یا نویزی بودن طیف
+low_band_ratio_mean,Band energy ratios,نسبت انرژی در محدوده فرکانسی مشخص
+mid_band_ratio_mean,Band energy ratios,نسبت انرژی در محدوده فرکانسی مشخص
+high_band_ratio_mean,Band energy ratios,نسبت انرژی در محدوده فرکانسی مشخص
+mfcc_1_mean,MFCC mean,میانگین ضریب MFCC در فریم‌های صوتی
+mfcc_2_mean,MFCC mean,میانگین ضریب MFCC در فریم‌های صوتی
+mfcc_3_mean,MFCC mean,میانگین ضریب MFCC در فریم‌های صوتی
+mfcc_4_mean,MFCC mean,میانگین ضریب MFCC در فریم‌های صوتی
+mfcc_5_mean,MFCC mean,میانگین ضریب MFCC در فریم‌های صوتی
+mfcc_6_mean,MFCC mean,میانگین ضریب MFCC در فریم‌های صوتی
+mfcc_7_mean,MFCC mean,میانگین ضریب MFCC در فریم‌های صوتی
+mfcc_8_mean,MFCC mean,میانگین ضریب MFCC در فریم‌های صوتی
+mfcc_9_mean,MFCC mean,میانگین ضریب MFCC در فریم‌های صوتی
+mfcc_10_mean,MFCC mean,میانگین ضریب MFCC در فریم‌های صوتی
+mfcc_11_mean,MFCC mean,میانگین ضریب MFCC در فریم‌های صوتی
+mfcc_12_mean,MFCC mean,میانگین ضریب MFCC در فریم‌های صوتی
+mfcc_13_mean,MFCC mean,میانگین ضریب MFCC در فریم‌های صوتی
+mfcc_1_std,MFCC standard deviation,انحراف معیار ضریب MFCC و تغییرپذیری آن
+mfcc_2_std,MFCC standard deviation,انحراف معیار ضریب MFCC و تغییرپذیری آن
+mfcc_3_std,MFCC standard deviation,انحراف معیار ضریب MFCC و تغییرپذیری آن
+mfcc_4_std,MFCC standard deviation,انحراف معیار ضریب MFCC و تغییرپذیری آن
+mfcc_5_std,MFCC standard deviation,انحراف معیار ضریب MFCC و تغییرپذیری آن
+mfcc_6_std,MFCC standard deviation,انحراف معیار ضریب MFCC و تغییرپذیری آن
+mfcc_7_std,MFCC standard deviation,انحراف معیار ضریب MFCC و تغییرپذیری آن
+mfcc_8_std,MFCC standard deviation,انحراف معیار ضریب MFCC و تغییرپذیری آن
+mfcc_9_std,MFCC standard deviation,انحراف معیار ضریب MFCC و تغییرپذیری آن
+mfcc_10_std,MFCC standard deviation,انحراف معیار ضریب MFCC و تغییرپذیری آن
+mfcc_11_std,MFCC standard deviation,انحراف معیار ضریب MFCC و تغییرپذیری آن
+mfcc_12_std,MFCC standard deviation,انحراف معیار ضریب MFCC و تغییرپذیری آن
+mfcc_13_std,MFCC standard deviation,انحراف معیار ضریب MFCC و تغییرپذیری آن
+delta_mfcc_1_absmean,Delta-MFCC,میانگین قدرمطلق تغییرات پیاپی ضریب MFCC
+delta_mfcc_2_absmean,Delta-MFCC,میانگین قدرمطلق تغییرات پیاپی ضریب MFCC
+delta_mfcc_3_absmean,Delta-MFCC,میانگین قدرمطلق تغییرات پیاپی ضریب MFCC
+delta_mfcc_4_absmean,Delta-MFCC,میانگین قدرمطلق تغییرات پیاپی ضریب MFCC
+delta_mfcc_5_absmean,Delta-MFCC,میانگین قدرمطلق تغییرات پیاپی ضریب MFCC
+delta_mfcc_6_absmean,Delta-MFCC,میانگین قدرمطلق تغییرات پیاپی ضریب MFCC
+delta_mfcc_7_absmean,Delta-MFCC,میانگین قدرمطلق تغییرات پیاپی ضریب MFCC
+delta_mfcc_8_absmean,Delta-MFCC,میانگین قدرمطلق تغییرات پیاپی ضریب MFCC
+delta_mfcc_9_absmean,Delta-MFCC,میانگین قدرمطلق تغییرات پیاپی ضریب MFCC
+delta_mfcc_10_absmean,Delta-MFCC,میانگین قدرمطلق تغییرات پیاپی ضریب MFCC
+delta_mfcc_11_absmean,Delta-MFCC,میانگین قدرمطلق تغییرات پیاپی ضریب MFCC
+delta_mfcc_12_absmean,Delta-MFCC,میانگین قدرمطلق تغییرات پیاپی ضریب MFCC
+delta_mfcc_13_absmean,Delta-MFCC,میانگین قدرمطلق تغییرات پیاپی ضریب MFCC
+spectral_flux_mean,Spectral flux,شدت تغییرات طیف بین فریم‌های متوالی
+spectral_flux_std,Spectral flux,شدت تغییرات طیف بین فریم‌های متوالی
+spectral_contrast_1,Spectral contrast,اختلاف قله و دره طیفی در یک باند فرکانسی
+spectral_contrast_2,Spectral contrast,اختلاف قله و دره طیفی در یک باند فرکانسی
+spectral_contrast_3,Spectral contrast,اختلاف قله و دره طیفی در یک باند فرکانسی
+spectral_contrast_4,Spectral contrast,اختلاف قله و دره طیفی در یک باند فرکانسی
+spectral_contrast_5,Spectral contrast,اختلاف قله و دره طیفی در یک باند فرکانسی
+spectral_contrast_6,Spectral contrast,اختلاف قله و دره طیفی در یک باند فرکانسی
+chroma_0,Chroma,انرژی نرمال‌شده یکی از ۱۲ کلاس زیر و بمی
+chroma_1,Chroma,انرژی نرمال‌شده یکی از ۱۲ کلاس زیر و بمی
+chroma_2,Chroma,انرژی نرمال‌شده یکی از ۱۲ کلاس زیر و بمی
+chroma_3,Chroma,انرژی نرمال‌شده یکی از ۱۲ کلاس زیر و بمی
+chroma_4,Chroma,انرژی نرمال‌شده یکی از ۱۲ کلاس زیر و بمی
+chroma_5,Chroma,انرژی نرمال‌شده یکی از ۱۲ کلاس زیر و بمی
+chroma_6,Chroma,انرژی نرمال‌شده یکی از ۱۲ کلاس زیر و بمی
+chroma_7,Chroma,انرژی نرمال‌شده یکی از ۱۲ کلاس زیر و بمی
+chroma_8,Chroma,انرژی نرمال‌شده یکی از ۱۲ کلاس زیر و بمی
+chroma_9,Chroma,انرژی نرمال‌شده یکی از ۱۲ کلاس زیر و بمی
+chroma_10,Chroma,انرژی نرمال‌شده یکی از ۱۲ کلاس زیر و بمی
+chroma_11,Chroma,انرژی نرمال‌شده یکی از ۱۲ کلاس زیر و بمی

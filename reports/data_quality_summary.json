@@ -1,0 +1,44 @@
+{
+  "tracks_total": 14,
+  "genres": {
+    "blues": 3,
+    "classical": 2,
+    "hiphop": 5,
+    "jazz": 1,
+    "rock": 3
+  },
+  "train_tracks": 10,
+  "train_genres": {
+    "blues": 2,
+    "classical": 1,
+    "hiphop": 4,
+    "jazz": 1,
+    "rock": 2
+  },
+  "test_tracks": 4,
+  "test_genres": {
+    "blues": 1,
+    "classical": 1,
+    "hiphop": 1,
+    "rock": 1
+  },
+  "features_per_track": 74,
+  "features_30s_rows": 14,
+  "features_3s_rows": 140,
+  "features_per_segment": 74,
+  "segments_per_track": {
+    "10": 14
+  },
+  "train_test_track_overlap": [],
+  "non_finite_feature_values_30s": 0,
+  "non_finite_feature_values_3s": 0,
+  "all_segments_keep_track_split": true,
+  "sample_rate_hz": [
+    22050
+  ],
+  "duration_seconds": [
+    30.0002,
+    30.0133
+  ],
+  "raw_wav_included": false
+}

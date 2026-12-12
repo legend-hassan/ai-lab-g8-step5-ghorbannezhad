@@ -1,0 +1,14 @@
+Step 5 algorithm unit-test check
+Source: tests/test_algorithm.py in the code repository
+Command: python -m unittest discover -s tests -v
+
+Result: 7 tests passed, 0 failures, 0 errors.
+
+Passed checks:
+- RBF kernel symmetry, unit diagonal, and positive semidefinite property
+- StandardScaler uses training statistics only
+- PCA preserves at least 95% of variance and returns the expected shape
+- Binary RBF-SVM solves a nonlinear XOR example and satisfies dual constraints
+- OvR predictions are deterministic and probabilities sum to one
+- Audio feature extractor returns 74 finite features and distinguishes sine from noise
+- Macro-F1 calculation handles imbalanced classes

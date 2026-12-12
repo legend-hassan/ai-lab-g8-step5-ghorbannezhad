@@ -1,0 +1,49 @@
+﻿protocol,level,model_key,model_name,n_features,accuracy,macro_precision,macro_recall,macro_f1,correct,total
+step2_holdout_tracks,track,majority_s4,Majority Class (ZeroR),28,0.25,0.0625,0.25,0.1,1,4
+step2_holdout_tracks,track,centroid_s4,Nearest Centroid (Step 4),28,1.0,1.0,1.0,1.0,4,4
+step2_holdout_tracks,track,gnb_s4,Gaussian NB (Step 4),28,0.75,0.625,0.75,0.6667,3,4
+step2_holdout_tracks,track,svm_s4,OvR RBF-SVM (28f),28,1.0,1.0,1.0,1.0,4,4
+step2_holdout_tracks,track,svm_s5,OvR RBF-SVM (74f),74,0.75,0.625,0.75,0.6667,3,4
+step2_holdout_tracks,track,svm_s5_pca,OvR RBF-SVM + PCA-95% (74f),74,0.75,0.625,0.75,0.6667,3,4
+loocv_14_tracks,track,majority_s4,Majority Class (ZeroR),28,0.3571,0.0714,0.2,0.1053,5,14
+loocv_14_tracks,track,centroid_s4,Nearest Centroid (Step 4),28,0.7143,0.6133,0.6267,0.6111,10,14
+loocv_14_tracks,track,gnb_s4,Gaussian NB (Step 4),28,0.6429,0.56,0.56,0.5543,9,14
+loocv_14_tracks,track,svm_s4,OvR RBF-SVM (28f),28,0.6429,0.5267,0.56,0.541,9,14
+loocv_14_tracks,track,svm_s5,OvR RBF-SVM (74f),74,0.7857,0.6333,0.6667,0.6485,11,14
+loocv_14_tracks,track,svm_s5_pca,OvR RBF-SVM + PCA-95% (74f),74,0.8571,0.6833,0.7333,0.7048,12,14
+loocv_13_tracks_no_jazz,track,majority_s4,Majority Class (ZeroR),28,0.3846,0.0962,0.25,0.1389,5,13
+loocv_13_tracks_no_jazz,track,centroid_s4,Nearest Centroid (Step 4),28,0.7692,0.7917,0.7833,0.7817,10,13
+loocv_13_tracks_no_jazz,track,gnb_s4,Gaussian NB (Step 4),28,0.6923,0.725,0.7,0.6972,9,13
+loocv_13_tracks_no_jazz,track,svm_s4,OvR RBF-SVM (28f),28,0.7692,0.7917,0.7833,0.7817,10,13
+loocv_13_tracks_no_jazz,track,svm_s5,OvR RBF-SVM (74f),74,0.8462,0.8333,0.8333,0.8333,11,13
+loocv_13_tracks_no_jazz,track,svm_s5_pca,OvR RBF-SVM + PCA-95% (74f),74,0.9231,0.9375,0.9167,0.9143,12,13
+step2_holdout_3s_segments,segment,majority_s4,Majority Class (ZeroR),28,0.25,0.0625,0.25,0.1,10,40
+step2_holdout_3s_segments,segment,centroid_s4,Nearest Centroid (Step 4),28,0.925,0.9268,0.925,0.9248,37,40
+step2_holdout_3s_segments,segment,gnb_s4,Gaussian NB (Step 4),28,0.95,0.95,0.95,0.95,38,40
+step2_holdout_3s_segments,segment,svm_s4,OvR RBF-SVM (28f),28,0.9,0.8995,0.9,0.8986,36,40
+step2_holdout_3s_segments,segment,svm_s5,OvR RBF-SVM (74f),74,0.8,0.8312,0.8,0.7875,32,40
+step2_holdout_3s_segments,segment,svm_s5_pca,OvR RBF-SVM + PCA-95% (74f),74,0.85,0.875,0.85,0.8431,34,40
+loto_14fold_segments,segment,majority_s4,Majority Class (ZeroR),28,0.3571,0.0714,0.2,0.1053,50,140
+loto_14fold_segments,track,majority_s4,Majority Class (ZeroR),28,0.3571,0.0714,0.2,0.1053,5,14
+loto_14fold_segments,segment,centroid_s4,Nearest Centroid (Step 4),28,0.7071,0.5571,0.614,0.5815,99,140
+loto_14fold_segments,track,centroid_s4,Nearest Centroid (Step 4),28,0.7143,0.6133,0.6267,0.6111,10,14
+loto_14fold_segments,segment,gnb_s4,Gaussian NB (Step 4),28,0.7214,0.5713,0.6253,0.5956,101,140
+loto_14fold_segments,track,gnb_s4,Gaussian NB (Step 4),28,0.7857,0.6333,0.6667,0.6485,11,14
+loto_14fold_segments,segment,svm_s4,OvR RBF-SVM (28f),28,0.7071,0.549,0.606,0.5727,99,140
+loto_14fold_segments,track,svm_s4,OvR RBF-SVM (28f),28,0.7857,0.6333,0.6667,0.6485,11,14
+loto_14fold_segments,segment,svm_s5,OvR RBF-SVM (74f),74,0.7357,0.5886,0.628,0.5992,103,140
+loto_14fold_segments,track,svm_s5,OvR RBF-SVM (74f),74,0.7857,0.6929,0.6667,0.6381,11,14
+loto_14fold_segments,segment,svm_s5_pca,OvR RBF-SVM + PCA-95% (74f),74,0.7571,0.6069,0.6507,0.6259,106,140
+loto_14fold_segments,track,svm_s5_pca,OvR RBF-SVM + PCA-95% (74f),74,0.8571,0.6833,0.7333,0.7048,12,14
+loto_13fold_segments_no_jazz,segment,majority_s4,Majority Class (ZeroR),28,0.3846,0.0962,0.25,0.1389,50,130
+loto_13fold_segments_no_jazz,track,majority_s4,Majority Class (ZeroR),28,0.3846,0.0962,0.25,0.1389,5,13
+loto_13fold_segments_no_jazz,segment,centroid_s4,Nearest Centroid (Step 4),28,0.7692,0.7594,0.7717,0.7613,100,130
+loto_13fold_segments_no_jazz,track,centroid_s4,Nearest Centroid (Step 4),28,0.7692,0.7917,0.7833,0.7817,10,13
+loto_13fold_segments_no_jazz,segment,gnb_s4,Gaussian NB (Step 4),28,0.7769,0.7672,0.7817,0.7714,101,130
+loto_13fold_segments_no_jazz,track,gnb_s4,Gaussian NB (Step 4),28,0.7692,0.7917,0.7833,0.7817,10,13
+loto_13fold_segments_no_jazz,segment,svm_s4,OvR RBF-SVM (28f),28,0.8,0.7886,0.7967,0.7839,104,130
+loto_13fold_segments_no_jazz,track,svm_s4,OvR RBF-SVM (28f),28,0.8462,0.8333,0.8333,0.8333,11,13
+loto_13fold_segments_no_jazz,segment,svm_s5,OvR RBF-SVM (74f),74,0.8077,0.8012,0.7975,0.789,105,130
+loto_13fold_segments_no_jazz,track,svm_s5,OvR RBF-SVM (74f),74,0.9231,0.9375,0.9167,0.9143,12,13
+loto_13fold_segments_no_jazz,segment,svm_s5_pca,OvR RBF-SVM + PCA-95% (74f),74,0.8,0.7927,0.7967,0.7911,104,130
+loto_13fold_segments_no_jazz,track,svm_s5_pca,OvR RBF-SVM + PCA-95% (74f),74,0.9231,0.9375,0.9167,0.9143,12,13
