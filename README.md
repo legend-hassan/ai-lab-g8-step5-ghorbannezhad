@@ -199,20 +199,4 @@
 | `reports/plots/confusion_matrix_loto_tracks.png` | ماتریس درهم‌ریختگی سطح قطعه |
 | `reports/plots/hyperparameter_sensitivity.png` | حساسیت نسبت به پارامتر C |
 
-## ۱۱. راهنمای بازتولید
 
-برای بازتولید کامل آزمایش‌ها، مخزن کد را نیز دریافت کنید:
-
-```bash
-git clone https://github.com/Ho3einWave/ai-lab-g8-step5-baseri.git
-cd ai-lab-g8-step5-baseri
-pip install -r requirements.txt
-python -m unittest discover -s tests -v
-python src/run_experiment.py
-```
-
-برای استخراج دوباره ویژگی‌ها از WAV خام، فایل‌های صوتی اصلی باید در دسترس باشند و مسیر آن‌ها به اسکریپت `src/prepare_data.py` داده شود. فایل‌های WAV خام در این بسته قرار ندارند؛ جدول‌های ویژگی پردازش‌شده در `data/processed/` موجودند و برای اجرای بنچمارک کافی هستند.
-
-## ۱۲. یادداشت درباره تفسیر نتایج
-
-تمام معیارهای گزارش‌شده در جدول‌های ارزیابی از خروجی `reports/main_algorithm_results.json` پروژه استخراج شده‌اند. آزمون‌های واحد نیز جداگانه اجرا و نتیجه آن‌ها ثبت شده است. با توجه به کوچک بودن مجموعه داده، به‌ویژه تک‌نمونه بودن Jazz، نتیجه‌ها باید به‌عنوان ارزیابی روی داده‌های فعلی گروه تفسیر شوند، نه برآورد قطعی عملکرد روی همه ژانرهای موسیقی.
